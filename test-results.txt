@@ -1,0 +1,11 @@
+PASS physical label candidate
+PASS no serial in toString
+PASS opaque card not treated as serial
+PASS url rejected as label
+PASS blank rejected
+PASS null rejected
+PASS no mode rejected
+PASS oversized rejected
+PASS embedded newline rejected
+PASS unknown share left opaque
+All 10 tests passed
